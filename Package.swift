@@ -54,7 +54,7 @@ let package = Package(
         .package(url: "https://github.com/groue/GRDB.swift", exact: "7.12.0"),
     ],
     targets: [
-        .binaryTarget(name: "PoolKitBinary", url: "https://github.com/ram-company/pool-kit-binaries/releases/download/0.1.0/PoolKitBinary.xcframework.zip", checksum: "70fc774aaf3fd5868e8866c3fbefc8c412126abce6df6611abc2ffd6137b3697"),
+        .binaryTarget(name: "PoolKitBinary", url: "https://github.com/ram-company/pool-kit-binaries/releases/download/0.1.1/PoolKitBinary.xcframework.zip", checksum: "25aff944bc7de445fe0df9b044e62175df4e04b3b0d04f636c37d3375092336b"),
         .target(
             name: "PoolKitLinks",
             dependencies: [
