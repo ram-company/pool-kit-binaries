@@ -1,15 +1,8 @@
 # Third-party notices
 
-PoolKit (`sdk/ios`) includes or depends on the third-party software below. Each part keeps its own licence. The terms in [LICENSE.md](LICENSE.md) cover only Random Access Memories Co.'s own code, not these parts.
+PoolKit includes or depends on the third-party software below. Each part keeps its own licence. The Pool Source-Available License in [LICENSE.md](LICENSE.md) covers only Random Access Memories Co.'s own code, not these parts.
 
-The Swift packages section and every licence text between `file:begin` and `file:end` markers are generated. After `Package.resolved` changes, run from the repository root:
-
-```sh
-(cd sdk/ios && swift package resolve)
-uv run --script sdk/ios/Notices/notices.py sdk/ios
-```
-
-The same command with `--check` exits with an error when this file is stale.
+The Swift packages section and every licence text between `file:begin` and `file:end` markers are generated from `Package.resolved` and each package's own checkout, and checked before every change is merged.
 
 ## Shipped in the package
 

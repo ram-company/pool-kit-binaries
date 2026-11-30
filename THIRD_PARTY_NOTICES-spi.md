@@ -1,15 +1,8 @@
 # Third-party notices
 
-PoolKitSPI (`sdk/spi`) depends on the third-party software below, through PoolKit (`sdk/ios`) and SwiftMacros. Each part keeps its own licence. The terms in [LICENSE.md](LICENSE.md) cover only Random Access Memories Co.'s own code, not these parts.
+PoolKitSPI depends on the third-party software below, through PoolKit and SwiftMacros. Each part keeps its own licence. The terms in [LICENSE.md](LICENSE.md) cover only Random Access Memories Co.'s own code, not these parts.
 
-The Swift packages section is generated. After `Package.resolved` changes, run from the repository root:
-
-```sh
-(cd sdk/spi && swift package resolve)
-uv run --script sdk/ios/Notices/notices.py sdk/spi
-```
-
-The same command with `--check` exits with an error when this file is stale; the `sdk-cli` workflow runs that check.
+The Swift packages section is generated from `Package.resolved` and each package's own checkout, and checked before every change is merged.
 
 ## Swift packages
 
