@@ -1641,3 +1641,18 @@ These are not in PoolKit's source or in a binary built from it.
 ### SigLIP 2 B/16 weights
 
 The default search model's weights are downloaded at run time from Pool's model manifest and checked by SHA-256; the repository keeps only stubs. They are Pool's Core ML export of SigLIP 2 B/16 at 224 px (open_clip `ViT-B-16-SigLIP2`, pretrained `webli`; https://huggingface.co/timm/ViT-B-16-SigLIP2, also published as https://huggingface.co/google/siglip2-base-patch16-224), converted to Core ML and compressed with 8-bit palettization. Licence: Apache-2.0, as both model cards state.
+
+### Photo category head
+
+The head that sorts photos other than screenshots into albums (`PoolCategoriesHead`) is Random Access Memories Co.'s own file, not third-party software. `PoolConfig`'s `installMissing` downloads it once, with the default model, from Pool's public Hugging Face repository (https://huggingface.co/poolday/pool-photo-categories), pinned by revision and checked by SHA-256.
+
+### Place data
+
+`PoolPlacesGeoNames` downloads one archive, `pool-places-<version>.tar.xz`, from a release of Pool's repository when the host calls `Places.install`; indexing never downloads it. The archive carries its own `NOTICE.txt` and holds:
+
+- GeoNames `cities500.txt`, `admin1CodesASCII.txt` and `countryInfo.txt`, © GeoNames (https://www.geonames.org), under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+- Place outlines built from Overture Maps divisions, which are OpenStreetMap boundaries, joined to GeoNames. They are a derivative database under the Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+
+The credit line, also in `Places.credit`:
+
+> Place outlines © OpenStreetMap contributors (ODbL), via Overture Maps Foundation; includes geoBoundaries, Esri Community Maps and LINZ data (CC BY 4.0). Place names © GeoNames (CC BY 4.0).

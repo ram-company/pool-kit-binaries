@@ -1,0 +1,1 @@
+// Carries PoolFolderSource's resources.

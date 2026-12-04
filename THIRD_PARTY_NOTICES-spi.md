@@ -1,6 +1,6 @@
 # Third-party notices
 
-PoolKitSPI depends on the third-party software below, through PoolKit and SwiftMacros. Each part keeps its own licence. The terms in [LICENSE.md](LICENSE.md) cover only Random Access Memories Co.'s own code, not these parts.
+PoolKitSPI depends on the third-party software below, through PoolKit and SwiftMacros. Each part keeps its own licence. The Pool Source-Available License in [LICENSE.md](LICENSE.md) covers only Random Access Memories Co.'s own code, not these parts.
 
 The Swift packages section is generated from `Package.resolved` and each package's own checkout, and checked before every change is merged.
 

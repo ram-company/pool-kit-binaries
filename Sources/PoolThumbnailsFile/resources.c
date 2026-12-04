@@ -1,0 +1,1 @@
+// Carries PoolThumbnailsFile's resources.
